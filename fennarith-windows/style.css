@@ -29,3 +29,11 @@ main { padding-block: 1.75rem 3rem; }
 dt { font-weight: 650; margin-top: .9rem; }
 dd { margin: .15rem 0 0; color: var(--muted); }
 footer { border-top: 1px solid var(--line); padding-block: 1.15rem 2rem; }
+.noads { border-left: .25rem solid #2e7d32; background: #fff; padding: 1rem 1.25rem; margin-top: 1rem; }
+.noads h2 { margin-top: 0; }
+.shot { margin: 1.25rem 0 0; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .75rem; background: #fff; }
+.shot figcaption { margin-top: .45rem; color: var(--muted); font-size: .95rem; }
+ul { color: var(--muted); padding-inline-start: 1.3rem; }
+li + li { margin-top: .4rem; }
+code { font-size: .9em; overflow-wrap: anywhere; }
